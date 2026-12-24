@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Feedback Form</title>
+</head>
+<body>
+    <h2>Customer Feedback Form</h2>
+    <form>
+        <label>Customer ID:</label><br>
+        <input type="text" value="C101" readonly><br><br>
+
+        <label>Your Name:</label><br>
+        <input type="text" required><br><br>
+
+        <label>Rate Our Service:</label><br>
+        <input type="range" min="1" max="10" step="1"><br><br>
+
+        <label>How was our service?</label><br>
+        <input type="radio" name="rating">Excellent
+        <input type="radio" name="rating">Good
+        <input type="radio" name="rating">Average<br><br>
+
+        <label>Your Feedback:</label><br>
+        <textarea rows="5" cols="30" placeholder="Write your feedback"></textarea><br><br>
+
+        <label>Would you recommend us?</label><br>
+        <input type="checkbox">Yes<br><br>
+
+        <input type="submit" value="Submit Feedback">
+        <input type="reset" value="Reset">
+    </form>
+</body>
+</html>
